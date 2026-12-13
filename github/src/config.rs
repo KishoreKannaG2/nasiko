@@ -8,7 +8,7 @@ use nasiko_utils::required_env;
 pub struct GitHubConfig {
     /// GitHub OAuth App `client_id`.
     pub client_id: String,
-
+    
     /// GitHub OAuth App `client_secret`.  Never log this.
     pub client_secret: String,
 
